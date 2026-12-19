@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+*.log
+*.tsbuildinfo
+services/campusfix-web/vite.config.js
+services/campusfix-web/vite.config.d.ts
+.DS_Store
+.azure/.preview-temp/

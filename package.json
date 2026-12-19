@@ -1,0 +1,19 @@
+{
+  "name": "campusfix",
+  "private": true,
+  "workspaces": [
+    "services/shared",
+    "services/campusfix-api",
+    "services/campusfix-web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @campusfix/shared && npm run build -w @campusfix/api && npm run build -w @campusfix/web",
+    "test": "npm run build -w @campusfix/shared && npm test -w @campusfix/api && npm test -w @campusfix/web",
+    "migrate": "npm run migrate -w @campusfix/api",
+    "dev:api": "npm run dev -w @campusfix/api",
+    "dev:web": "npm run dev -w @campusfix/web"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
